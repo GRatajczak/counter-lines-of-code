@@ -1,0 +1,97 @@
+.intagramWrapper {
+    position: relative;
+    min-height: 300px;
+    z-index: 0;
+    h2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 26px;
+        font-weight: 700;
+        &:hover {
+            svg + path {
+                fill: $honey;
+            }
+        }
+    }
+    svg {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        path {
+            transition: fill 0.3s;
+        }
+        &:hover {
+            path {
+                fill: $honey;
+            }
+        }
+        @include tablet-small {
+            width: 60px;
+        }
+    }
+}
+.image {
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    display: block !important;
+    cursor: grab;
+    position: relative;
+    z-index: 1;
+
+    &:after {
+        content: "";
+        width: 100%;
+        height: 100%;
+        display: block;
+        z-index: 2;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+    img {
+        border-radius: 8px !important;
+        overflow: hidden !important;
+        display: block !important;
+    }
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: -90px;
+    gap: 16px;
+    @include tablet-small {
+        gap: 8px;
+        margin-bottom: -120px;
+    }
+    .image {
+        &:nth-of-type(1) {
+            margin-top: 32px;
+        }
+
+        &:nth-of-type(3) {
+            margin-top: 32px;
+        }
+    }
+}
+.reverse {
+    display: flex;
+    justify-content: center;
+    margin-top: -60px;
+    margin-bottom: 60px;
+    @include tablet-small {
+        gap: 8px;
+        margin-top: -60px;
+    }
+    .image {
+        &:nth-of-type(1) {
+            margin-top: -64px;
+        }
+
+        &:nth-of-type(3) {
+            margin-top: -64px;
+        }
+    }
+}

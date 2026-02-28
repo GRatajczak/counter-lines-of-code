@@ -1,0 +1,87 @@
+.faq {
+    position: relative;
+    padding: 68px 0;
+    margin-bottom: $marginBetweenSections;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.faqBorderTop {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 0;
+    transform: rotate(180deg);
+    z-index: 2;
+    height: 40px;
+}
+.faqBorderBottom {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 0;
+    z-index: 2;
+    height: 40px;
+}
+.backgroundImage {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    top: 0;
+    height: 100%;
+    object-fit: cover;
+}
+
+.background {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 0;
+    z-index: 1;
+    background-color: $black;
+    opacity: 0.6;
+    height: 100%;
+}
+.wrapper {
+    position: relative;
+    z-index: 3;
+}
+
+.headingFAQ {
+    text-align: center;
+    color: $white;
+}
+
+.buttonFAQ {
+    width: max-content;
+    color: $white !important;
+    display: block;
+
+    margin: 48px auto 0;
+
+    &:after,
+    &:before {
+        background-color: $white !important;
+    }
+    span {
+        &:after,
+        &:before {
+            background-color: $white !important;
+        }
+    }
+}
+.faqBlack {
+    .buttonFAQ {
+        color: $black !important;
+    }
+    .headingFAQ {
+        color: $black;
+    }
+}
+.headingLeft {
+    text-align: left;
+}
+.noPadding {
+    padding: 0;
+}

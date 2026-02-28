@@ -1,0 +1,97 @@
+.button {
+    text-align: center;
+    color: $black;
+    font-weight: 500;
+    background: transparent;
+    outline: none !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    min-width: 130px;
+    min-height: 40px;
+    line-height: 42px !important;
+    padding: 0;
+    border: none;
+    &::before {
+        position: absolute;
+        content: "";
+        right: 0;
+        bottom: 0;
+        background: $black;
+        transition: all 0.3s ease;
+        height: 50%;
+        width: 2px;
+    }
+    &:after {
+        position: absolute;
+        content: "";
+        right: 0;
+        bottom: 0;
+        background: $black;
+        transition: all 0.3s ease;
+        width: 50%;
+        height: 2px;
+    }
+    &:hover::after {
+        width: 100%;
+    }
+    &:hover::before {
+        height: 100%;
+    }
+    span {
+        position: relative;
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        padding: 10px 20px;
+        height: 100%;
+        &:before {
+            position: absolute;
+            content: "";
+            left: 0;
+            top: 0;
+            background: $black;
+            transition: all 0.3s ease;
+            width: 2px;
+            height: 50%;
+        }
+        &:after {
+            position: absolute;
+            content: "";
+            left: 0;
+            top: 0;
+            background: $black;
+            transition: all 0.3s ease;
+            width: 50%;
+            height: 2px;
+        }
+        &:hover::after {
+            width: 100%;
+        }
+        &:hover::before {
+            height: 100%;
+        }
+    }
+}
+.disabled {
+    cursor: initial;
+    opacity: 0.6;
+}
+.white {
+    color: $white;
+    &:after,
+    &:before {
+        background-color: $white !important;
+    }
+    span {
+        &:after,
+        &:before {
+            background-color: $white !important;
+        }
+    }
+}
+.smallPadding {
+    span {
+        padding: 1px 4px;
+    }
+}

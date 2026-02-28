@@ -1,0 +1,90 @@
+.footer {
+    background-color: $black;
+    padding: 120px 0 60px;
+    position: relative;
+    @include tablet-small {
+        margin-top: 40px;
+    }
+}
+.border {
+    position: absolute;
+    width: 100%;
+    height: 40px;
+    left: 0;
+    top: 0;
+    transform: rotate(180deg);
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    @include mobile {
+        flex-direction: column;
+    }
+}
+.leftContainer {
+    max-width: 40%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+    @include tablet-small {
+        max-width: 80%;
+        grid-template-columns: 1fr;
+    }
+}
+.rightContainer {
+    align-self: flex-end;
+    @include mobile {
+        margin-top: 20px;
+        align-self: flex-start;
+    }
+}
+.link {
+    font-size: 20px;
+    line-height: 30px;
+    position: relative;
+    max-width: max-content;
+    color: $white;
+    &:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        height: 1px;
+        width: 100%;
+        display: block;
+        background-color: $honey;
+        transition: transform 0.3s;
+        transform-origin: right;
+        transform: scaleX(0);
+    }
+    &:hover:after {
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+}
+.icon {
+    cursor: pointer;
+    svg {
+        path {
+            transition: all 0.3s;
+        }
+    }
+    &:hover {
+        svg {
+            path {
+                fill: $honey;
+            }
+        }
+    }
+    &:first-child {
+        margin-right: 32px;
+        @include mobile {
+            margin-right: 16px;
+        }
+    }
+}
+.bottom {
+    background-color: $white;
+    padding: 13px 0;
+}

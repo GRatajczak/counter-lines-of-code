@@ -1,0 +1,17 @@
+.productContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 64px 20px;
+    transition: all 0.3s;
+    @include tablet {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 32px 20px;
+    }
+    @include tablet-small {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 20px;
+    }
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,21 @@
+.imageContainer {
+    padding: 0;
+    max-width: 100%;
+    overflow: hidden;
+    max-height: 510px;
+    @include tablet-small {
+        max-height: initial;
+        height: 400px;
+    }
+}
+
+.image {
+    width: 100%;
+    object-fit: cover;
+    height: 120vh;
+    display: block;
+    @include tablet-small {
+        height: 100vh;
+        object-fit: cover;
+    }
+}

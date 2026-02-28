@@ -1,0 +1,84 @@
+.firstParagraph {
+    width: 100%;
+    max-width: 510px;
+    @include tablet {
+        padding: 0 30px;
+    }
+}
+.contentAboutUs {
+    h3 {
+        font-family: "Lato";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 38px;
+        text-transform: uppercase;
+        margin-bottom: 32px;
+        @include mobile {
+            font-size: 24px;
+            line-height: 28px;
+        }
+    }
+}
+
+.buttonAboutUs {
+    display: block;
+    width: max-content;
+    margin-top: 40px;
+    span {
+        padding: 10px 50px;
+    }
+    @include mobile {
+        margin: 40px auto 0;
+    }
+}
+.imageWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: -90px 0 -200px;
+    @include tablet {
+        padding-right: 30px;
+    }
+}
+.imageWrapperMobile {
+    margin: 40px 0;
+}
+.image {
+    max-width: 440px;
+    max-height: 620px;
+    border-radius: 6px;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    @include tablet-small {
+        max-width: initial;
+        max-height: initial;
+    }
+}
+.innerImageWrapper {
+    display: flex;
+    margin-left: 30px;
+    width: 40%;
+    flex-direction: column;
+    & .image:first-child {
+        margin-bottom: 30px;
+    }
+}
+.mobileContainer {
+    @include tablet {
+        padding: 0;
+    }
+}
+.mobileView {
+    display: none;
+    @include tablet-small {
+        display: block;
+    }
+}
+.desctopView {
+    display: flex;
+    @include tablet-small {
+        display: none;
+    }
+}

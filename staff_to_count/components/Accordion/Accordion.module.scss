@@ -1,0 +1,76 @@
+.accordion {
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border-top: 1px solid $white;
+    border-bottom: 1px solid $white;
+
+    &.black {
+        border-top: 1px solid $black;
+        border-bottom: 1px solid $black;
+        & .title,
+        & .content {
+            color: $black !important;
+        }
+        & .singleAccordion:not(:last-child) {
+            border-bottom: 1px solid $black !important;
+        }
+        svg {
+            path {
+                fill: $black !important;
+            }
+        }
+    }
+}
+.biggerMaxWidth {
+    max-width: initial;
+}
+.singleAccordion {
+    color: $white;
+    &:not(:last-child) {
+        border-bottom: 1px solid $white;
+    }
+}
+.title {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    color: $white;
+    padding: 24px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s linear;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    cursor: pointer;
+}
+
+.content {
+    overflow: hidden;
+    transition: all 0.5s linear;
+    -webkit-transition: all 0.5s linear;
+    -o-transition: all 0.5s linear;
+    height: 100%;
+    max-height: 0;
+    &.show {
+        max-height: 999px;
+    }
+}
+
+.button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+
+    svg {
+        transition: all 0.3s;
+        -webkit-transition: all 0.3s;
+        -o-transition: all 0.3s;
+    }
+    &.show {
+        svg {
+            transform: rotate(180deg);
+        }
+    }
+}

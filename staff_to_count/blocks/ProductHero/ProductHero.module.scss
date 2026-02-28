@@ -1,0 +1,175 @@
+.container {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    color: #fff;
+    margin: 0 auto $marginBetweenSections;
+    @include tablet-small {
+        margin: 0 auto $marginBetweenSectionsMobile;
+        padding-bottom: 32px;
+    }
+}
+.small {
+    margin-left: 8px;
+    font-size: 17px;
+}
+
+.loader {
+    width: 30%;
+    @include tablet-small {
+        width: 100%;
+    }
+}
+.backgroundImage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.innerContainer {
+    position: relative;
+    z-index: 1;
+}
+.price {
+    margin-top: 24px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.button {
+    margin-top: 32px;
+    padding: 18px 24px;
+    max-width: 380px;
+    width: 100%;
+    color: $black;
+    background-color: $white;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s, opacity 0.3s;
+    -webkit-transition: background-color 0.3s, color 0.3s, opacity 0.3s;
+    -o-transition: background-color 0.3s, color 0.3s, opacity 0.3s;
+    &:hover {
+        background-color: $honey;
+        color: $white;
+    }
+}
+.disabled {
+    opacity: 0.6;
+    cursor: initial;
+    &:hover {
+        background-color: $white;
+        color: $black;
+    }
+}
+.categories {
+    opacity: 0.8;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    p {
+        margin-right: 10px;
+        margin-bottom: 8px;
+    }
+}
+.dot {
+    height: 6px;
+    width: 6px;
+    background-color: $white;
+    opacity: 0.8;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-bottom: 8px;
+}
+.scrolldown {
+    position: absolute;
+    right: 30px;
+    bottom: 0;
+    cursor: pointer;
+    @include tablet-small {
+        display: none;
+    }
+    path {
+        transition: all 0.6s;
+    }
+    &:hover {
+        path {
+            transform: translateY(5px);
+        }
+    }
+}
+.promotion {
+    text-decoration: line-through;
+    margin-right: 12px;
+    opacity: 0.8;
+}
+.salePrice {
+    font-size: 22px;
+}
+
+.promotionImg {
+    position: absolute;
+    top: 0px;
+    right: -2px;
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+
+.border {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 40px;
+    z-index: 2;
+}
+
+.variationButton {
+    padding: 12px 42px;
+    width: max-content;
+    margin-top: 0;
+    position: relative;
+    @include tablet-small {
+        width: calc(50% - 6px);
+    }
+    &.active {
+        background-color: $honey;
+        color: $white;
+    }
+}
+.variationsWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 16px;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.variationsWrapper {
+    overflow: hidden;
+    transition: all 1s linear;
+    -webkit-transition: all 1s linear;
+    -o-transition: all 1s linear;
+    height: 100%;
+    max-height: 0;
+    &.show {
+        max-height: 600px;
+    }
+}

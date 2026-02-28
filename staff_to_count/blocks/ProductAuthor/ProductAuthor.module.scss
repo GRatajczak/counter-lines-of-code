@@ -1,0 +1,40 @@
+.headingAuthor {
+    text-align: center;
+    margin-bottom: 64px;
+    @include tablet-small {
+        margin-bottom: 32px;
+    }
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @include tablet-small {
+        flex-direction: column;
+    }
+}
+.authorName {
+    font-family: "Lato";
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38px;
+    margin-bottom: 32px;
+    color: $black;
+    @include tablet-small {
+        margin-bottom: 16px;
+    }
+}
+
+.contentAuthor {
+    color: #615d5d;
+    max-width: 360px;
+}
+
+.contentWrapper {
+    margin-left: 64px;
+    @include tablet-small {
+        text-align: center;
+        margin-left: 0;
+        margin-top: 32px;
+    }
+}

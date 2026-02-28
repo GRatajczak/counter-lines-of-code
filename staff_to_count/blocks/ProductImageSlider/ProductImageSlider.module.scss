@@ -1,0 +1,58 @@
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    @include tablet {
+        flex-direction: column;
+    }
+}
+.contentWrapper {
+    display: inline-block;
+    height: 100%;
+    width: calc(40% - 64px);
+    margin-right: 64px;
+    max-width: 350px;
+    @include tablet {
+        width: 100%;
+        max-width: initial;
+    }
+}
+.imageWrapper {
+    display: inline-block;
+    width: 60%;
+    @include tablet {
+        width: 100%;
+        margin-bottom: 32px;
+    }
+}
+
+.grayColor {
+    color: #615d5d;
+}
+
+.image {
+    height: 480px;
+    max-width: 406px;
+    width: 96%;
+    border-radius: 6px;
+    object-fit: cover;
+    cursor: grab;
+    @include tablet {
+        width: 100%;
+        max-width: initial;
+    }
+}
+.slide {
+    width: 406px;
+}
+.contentText {
+    color: #615d5d;
+}
+.descWrapper {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.boldText {
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
